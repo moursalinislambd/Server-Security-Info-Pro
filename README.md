@@ -1,9 +1,11 @@
-[![GitHub Stars](https://img.shields.io/github/stars/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/issues)
-[![GitHub License](https://img.shields.io/github/license/moursalinislambd/Server-Security-Info-Pro?style=flat)](https://github.com/moursalinislambd/Server-Security-Info-Pro/blob/main/LICENSE)
-[![Last Commit](https://img.shields.io/github/last-commit/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=git&logoColor=white)](https://github.com/moursalinislambd/Server-Security-Info-Pro/commits/main)
-[![Repo Size](https://img.shields.io/github/repo-size/moursalinislambd/Server-Security-Info-Pro?style=flat)](https://github.com/moursalinislambd/Server-Security-Info-Pro)
+<p align="center">
+  <a href="https://github.com/moursalinislambd/Server-Security-Info-Pro/stargazers"><img src="https://img.shields.io/github/stars/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github" alt="Stars"></a>
+  <a href="https://github.com/moursalinislambd/Server-Security-Info-Pro/issues"><img src="https://img.shields.io/github/issues/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github" alt="Issues"></a>
+  <a href="https://github.com/moursalinislambd/Server-Security-Info-Pro/blob/main/LICENSE"><img src="https://img.shields.io/github/license/moursalinislambd/Server-Security-Info-Pro?style=flat" alt="License"></a>
+  <a href="https://github.com/moursalinislambd/Server-Security-Info-Pro/commits/main"><img src="https://img.shields.io/github/last-commit/moursalinislambd/Server-Security-Info-Pro?style=flat" alt="Last Commit"></a>
+  <a href="https://onexusdev.xyz/"><img src="https://img.shields.io/badge/Website-onexusdev.xyz-0A66C2?style=flat&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/moursalinislambd/"><img src="https://img.shields.io/badge/Author-moursalinislambd-181717?style=flat&logo=github&logoColor=white" alt="Author"></a>
+</p>
 ## 1. Introduction
 
 Server & Security Info Pro scans a WordPress site, gives it a **security
