@@ -1,3 +1,5 @@
+![License](https://img.shields.io/badge/license-MIT-blue)
+
 ## 1. Introduction
 
 Server & Security Info Pro scans a WordPress site, gives it a **security
