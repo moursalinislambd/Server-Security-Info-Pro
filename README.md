@@ -1,5 +1,9 @@
-![License](https://img.shields.io/badge/license-MIT-blue)
-
+[![GitHub Stars](https://img.shields.io/github/stars/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=github)](https://github.com/moursalinislambd/Server-Security-Info-Pro/issues)
+[![GitHub License](https://img.shields.io/github/license/moursalinislambd/Server-Security-Info-Pro?style=flat)](https://github.com/moursalinislambd/Server-Security-Info-Pro/blob/main/LICENSE)
+[![Last Commit](https://img.shields.io/github/last-commit/moursalinislambd/Server-Security-Info-Pro?style=flat&logo=git&logoColor=white)](https://github.com/moursalinislambd/Server-Security-Info-Pro/commits/main)
+[![Repo Size](https://img.shields.io/github/repo-size/moursalinislambd/Server-Security-Info-Pro?style=flat)](https://github.com/moursalinislambd/Server-Security-Info-Pro)
 ## 1. Introduction
 
 Server & Security Info Pro scans a WordPress site, gives it a **security
