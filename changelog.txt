@@ -1,0 +1,19 @@
+Server & Security Info Pro - Changelog
+
+= 3.0.0 =
+* Pro: file change monitor (baseline + daily comparison, normal updates accepted automatically)
+* Pro: known-vulnerability check with the WPScan API
+* Pro: extra URL monitors with keyword check
+* Pro: branded client report (print as PDF, download, email) and weekly client email, white label option
+* Pro: maintenance mode (HTTP 503) with allowed IPs, auto-update switches, settings export / import
+* Redesigned dashboard: KPI cards, charts, activity log, inventory, onboarding
+* Scanner rewritten: cached, grouped, "could not check" instead of a false "secure"
+
+= 2.1.0 =
+* Professional dashboard design, activity log, inventory tab, error log viewer, blocked IP list
+
+= 2.0.0 =
+* Complete rewrite: asynchronous scanner, hardening toggles, uptime monitor with alerts, integrity scan, safe cleanup
+
+= 1.0 =
+* First release

@@ -1,0 +1,2045 @@
+# Translation template for Server & Security Info.
+msgid ""
+msgstr ""
+"Project-Id-Version: Server & Security Info 3.0.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: server-security-info\n"
+
+msgid "%1$s known vulnerability(ies): %2$s"
+msgstr ""
+
+msgid "%1$s new, %2$s modified, %3$s deleted code file(s) since the baseline."
+msgstr ""
+
+msgid "%1$s problem(s), %2$s warning(s). Last scan: %3$s."
+msgstr ""
+
+msgid "%s %s is fine."
+msgstr ""
+
+msgid "%s %s is outdated."
+msgstr ""
+
+msgid "%s administrator(s): %s"
+msgstr ""
+
+msgid "%s checks passed."
+msgstr ""
+
+msgid "%s free on the server disk (%s%%)."
+msgstr ""
+
+msgid "%s inactive plugin(s) installed: %s"
+msgstr ""
+
+msgid "%s late"
+msgstr ""
+
+msgid "%s plugin update(s) pending: %s"
+msgstr ""
+
+msgid "%s scheduled tasks are overdue."
+msgstr ""
+
+msgid "%s theme update(s) pending."
+msgstr ""
+
+msgid "A DMARC record exists for %s."
+msgstr ""
+
+msgid "A branded report you can print as PDF, download or email to a client. Add your own name, logo and colour."
+msgstr ""
+
+msgid "A custom prefix is used."
+msgstr ""
+
+msgid "A default prefix makes some automated SQL attacks slightly easier."
+msgstr ""
+
+msgid "A few plugins keep PHP files in uploads and may stop working. A backup of .htaccess is taken. Continue?"
+msgstr ""
+
+msgid "A full disk breaks uploads, backups, caching and can corrupt the database."
+msgstr ""
+
+msgid "A low value silently drops fields when saving large menus or builder pages."
+msgstr ""
+
+msgid "A persistent object cache (Redis/Memcached) is active."
+msgstr ""
+
+msgid "A plugin that supports two-factor login is active."
+msgstr ""
+
+msgid "Accent colour"
+msgstr ""
+
+msgid "Accept risk"
+msgstr ""
+
+msgid "Accepted risk"
+msgstr ""
+
+msgid "Accepted risks"
+msgstr ""
+
+msgid "Accounts & protection"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Active plugins"
+msgstr ""
+
+msgid "Active theme"
+msgstr ""
+
+msgid "Activity"
+msgstr ""
+
+msgid "Activity log"
+msgstr ""
+
+msgid "Add a DMARC TXT record at _dmarc.yourdomain (start with p=none to only monitor)."
+msgstr ""
+
+msgid "Add an SPF TXT record at your DNS provider (your email/hosting provider shows the exact value)."
+msgstr ""
+
+msgid "Adds X-Content-Type-Options, X-Frame-Options and Referrer-Policy. Cached pages served directly by a server cache may not include them."
+msgstr ""
+
+msgid "Administrator accounts"
+msgstr ""
+
+msgid "Administrator logged in: %s"
+msgstr ""
+
+msgid "Administrator role granted to: %s"
+msgstr ""
+
+msgid "Alert channels"
+msgstr ""
+
+msgid "Alert me instantly when someone becomes an administrator"
+msgstr ""
+
+msgid "All"
+msgstr ""
+
+msgid "All important extensions are loaded."
+msgstr ""
+
+msgid "All plugins are up to date."
+msgstr ""
+
+msgid "All recommended protections are already on."
+msgstr ""
+
+msgid "All themes are up to date."
+msgstr ""
+
+msgid "Allowed IP addresses, one per line (your IP: %s)"
+msgstr ""
+
+msgid "An SPF record exists for %s."
+msgstr ""
+
+msgid "An administrator account is named admin, the first name attackers try."
+msgstr ""
+
+msgid "An expired certificate shows a full-page browser warning and visitors leave."
+msgstr ""
+
+msgid "Another security plugin limits failed logins."
+msgstr ""
+
+msgid "Anyone can browse and download every file in an exposed folder."
+msgstr ""
+
+msgid "Apache/LiteSpeed only. Disables folder listing and blocks backups, logs, dotfiles, readme.html and .git through a marked block in .htaccess. A backup is taken and the change is rolled back automatically if the site stops answering."
+msgstr ""
+
+msgid "Apache/LiteSpeed only. Stops uploaded PHP files from running. A few plugins that store PHP in uploads may stop working."
+msgstr ""
+
+msgid "Approved comments"
+msgstr ""
+
+msgid "Ask your host to switch to a currently supported PHP version (cPanel: MultiPHP Manager), then test your site."
+msgstr ""
+
+msgid "Ask your host to upgrade the database server."
+msgstr ""
+
+msgid "At risk"
+msgstr ""
+
+msgid "Attackers scan for exact software versions to pick matching exploits."
+msgstr ""
+
+msgid "Attackers scan for the exact WordPress version to pick a matching exploit."
+msgstr ""
+
+msgid "Attackers scan the internet for sites that run plugin or theme versions with published security holes."
+msgstr ""
+
+msgid "Attackers try the username admin first in every password-guessing attack."
+msgstr ""
+
+msgid "Author ID redirects do not reveal usernames."
+msgstr ""
+
+msgid "Author page URLs contain usernames."
+msgstr ""
+
+msgid "Auto-drafts older than 7 days"
+msgstr ""
+
+msgid "Auto-update all plugins"
+msgstr ""
+
+msgid "Auto-update all themes"
+msgstr ""
+
+msgid "Autoloaded data is %s."
+msgstr ""
+
+msgid "Autoloaded data is %s. Largest: %s"
+msgstr ""
+
+msgid "Autoloaded options"
+msgstr ""
+
+msgid "Autoloaded options are loaded on every page view. Large data slows every request."
+msgstr ""
+
+msgid "Average response (24h)"
+msgstr ""
+
+msgid "Background monitor"
+msgstr ""
+
+msgid "Backup plugin active: %s"
+msgstr ""
+
+msgid "Backups"
+msgstr ""
+
+msgid "Backups are the only reliable way back after a hack, a bad update or a server failure."
+msgstr ""
+
+msgid "Baseline made %s. No comparison has run yet (it runs daily)."
+msgstr ""
+
+msgid "Baseline saved"
+msgstr ""
+
+msgid "Baseline: %1$s ago, %2$s files."
+msgstr ""
+
+msgid "Basic security headers"
+msgstr ""
+
+msgid "Behind Cloudflare"
+msgstr ""
+
+msgid "Behind a proxy (X-Forwarded-For)"
+msgstr ""
+
+msgid "Behind a proxy (X-Real-IP)"
+msgstr ""
+
+msgid "Block PHP execution in uploads"
+msgstr ""
+
+msgid "Block username enumeration"
+msgstr ""
+
+msgid "Blocked IP addresses"
+msgstr ""
+
+msgid "By"
+msgstr ""
+
+msgid "CPU load (1 / 5 / 15 min)"
+msgstr ""
+
+msgid "Changes that matter for security: plugins, themes, users, administrator logins, lockouts and protection switches."
+msgstr ""
+
+msgid "Charset / collation"
+msgstr ""
+
+msgid "Check interval"
+msgstr ""
+
+msgid "Check now"
+msgstr ""
+
+msgid "Check when my domain registration expires"
+msgstr ""
+
+msgid "Checked"
+msgstr ""
+
+msgid "Checked from your server in the background, every few minutes."
+msgstr ""
+
+msgid "Checks every plugin and theme against the WPScan vulnerability database. Needs a free API token from wpscan.com (about 25 lookups per day). Results are cached for 3 days and at most 10 new lookups run per scan."
+msgstr ""
+
+msgid "Clean selected"
+msgstr ""
+
+msgid "Client report"
+msgstr ""
+
+msgid "Code files changed on your site"
+msgstr ""
+
+msgid "Code that changed without a plugin, theme or WordPress update is a classic sign of a hack."
+msgstr ""
+
+msgid "Compare daily and alert me about unexpected changes"
+msgstr ""
+
+msgid "Compares your WordPress core files with the official checksums from wordpress.org (an external request). Themes and plugins are not included."
+msgstr ""
+
+msgid "Compression"
+msgstr ""
+
+msgid "Compression makes pages download several times faster."
+msgstr ""
+
+msgid "Content"
+msgstr ""
+
+msgid "Controls how much of your URLs is shared with other sites."
+msgstr ""
+
+msgid "Copied to clipboard."
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Copy the text below and keep it safe."
+msgstr ""
+
+msgid "Copy this and paste it into a support ticket for your host or a plugin author. It contains no passwords."
+msgstr ""
+
+msgid "Core"
+msgstr ""
+
+msgid "Core file integrity"
+msgstr ""
+
+msgid "Could not check"
+msgstr ""
+
+msgid "Could not check (the site did not answer its own requests)."
+msgstr ""
+
+msgid "Could not download the official checksums from wordpress.org."
+msgstr ""
+
+msgid "Could not read the certificate from this server."
+msgstr ""
+
+msgid "Could not read the options table."
+msgstr ""
+
+msgid "Could not write the .htaccess file."
+msgstr ""
+
+msgid "Count attempts within (minutes)"
+msgstr ""
+
+msgid "Create / update baseline"
+msgstr ""
+
+msgid "Create a baseline first."
+msgstr ""
+
+msgid "Create a free account at wpscan.com, copy the API token and paste it in Tools → Vulnerability database."
+msgstr ""
+
+msgid "Create a new administrator with a different username, log in with it, then delete the old admin account and assign its content to the new one."
+msgstr ""
+
+msgid "DISABLE_WP_CRON"
+msgstr ""
+
+msgid "DISABLE_WP_CRON is on: make sure a real server cron calls wp-cron.php every few minutes."
+msgstr ""
+
+msgid "DMARC record"
+msgstr ""
+
+msgid "DMARC tells mail providers what to do with fake emails sent in your name."
+msgstr ""
+
+msgid "DNS lookups are not available on this server."
+msgstr ""
+
+msgid "Database"
+msgstr ""
+
+msgid "Database server"
+msgstr ""
+
+msgid "Database size (WordPress tables)"
+msgstr ""
+
+msgid "Database table prefix"
+msgstr ""
+
+msgid "Deactivated plugins can still contain code that attackers can reach."
+msgstr ""
+
+msgid "Debug logging slows the site and the log file can grow very large."
+msgstr ""
+
+msgid "Debug mode"
+msgstr ""
+
+msgid "Delete debug.log and turn on \"Protect sensitive files and folders\" in the Hardening tab."
+msgstr ""
+
+msgid "Delete old backups/logs and unused media, or upgrade your hosting plan."
+msgstr ""
+
+msgid "Delete plugins you do not use (Plugins → Installed Plugins → Delete)."
+msgstr ""
+
+msgid "Delete the listed files from the server now. Then turn on \"Protect sensitive files and folders\" in the Hardening tab."
+msgstr ""
+
+msgid "Delete the selected items permanently? This cannot be undone. Make a backup first."
+msgstr ""
+
+msgid "Deleted code files"
+msgstr ""
+
+msgid "Deletes data permanently. Make a backup first. Nothing is deleted until you press the button and confirm."
+msgstr ""
+
+msgid "Detected: %s"
+msgstr ""
+
+msgid "Developed by"
+msgstr ""
+
+msgid "Direct connection (default)"
+msgstr ""
+
+msgid "Directory listing"
+msgstr ""
+
+msgid "Disable XML-RPC"
+msgstr ""
+
+msgid "Disable file editor"
+msgstr ""
+
+msgid "Disables camera, microphone and USB access for your pages and embedded content."
+msgstr ""
+
+msgid "Disk forecast"
+msgstr ""
+
+msgid "Dismiss"
+msgstr ""
+
+msgid "Domain registration"
+msgstr ""
+
+msgid "Down"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Downtime history"
+msgstr ""
+
+msgid "Email a weekly security report"
+msgstr ""
+
+msgid "Email address(es), comma separated"
+msgstr ""
+
+msgid "Email delivery test"
+msgstr ""
+
+msgid "Email now"
+msgstr ""
+
+msgid "Empty log"
+msgstr ""
+
+msgid "Empty the log file? This cannot be undone."
+msgstr ""
+
+msgid "Enable Gzip/Brotli in your hosting panel or through a cache plugin. If you use Cloudflare, it may compress at the edge."
+msgstr ""
+
+msgid "Enable OPcache in your hosting PHP settings."
+msgstr ""
+
+msgid "Enable background checks"
+msgstr ""
+
+msgid "Enable the missing extensions in your hosting PHP settings (cPanel: Select PHP Version → Extensions)."
+msgstr ""
+
+msgid "Environment type"
+msgstr ""
+
+msgid "Error log viewer"
+msgstr ""
+
+msgid "Event"
+msgstr ""
+
+msgid "Every %d minutes"
+msgstr ""
+
+msgid "Every administrator account is a way in. Unused ones are rarely watched."
+msgstr ""
+
+msgid "Every switch can be turned off again. Features marked PHP work on any server and never edit your files."
+msgstr ""
+
+msgid "Executable files found in uploads: %s"
+msgstr ""
+
+msgid "Expired transients"
+msgstr ""
+
+msgid "Expiry date is not available for this domain extension (RDAP)."
+msgstr ""
+
+msgid "Export"
+msgstr ""
+
+msgid "Export JSON"
+msgstr ""
+
+msgid "Export your settings and import them on another site. Passwords, tokens and .htaccess switches are never included."
+msgstr ""
+
+msgid "Exposure & enumeration"
+msgstr ""
+
+msgid "Extension: %s"
+msgstr ""
+
+msgid "Extra URLs and keyword checks"
+msgstr ""
+
+msgid "Failed attempts before lockout"
+msgstr ""
+
+msgid "Failed-login limits"
+msgstr ""
+
+msgid "File change baseline created (%s files)"
+msgstr ""
+
+msgid "File change monitor"
+msgstr ""
+
+msgid "File permissions"
+msgstr ""
+
+msgid "Files & permissions"
+msgstr ""
+
+msgid "Files with suspicious code"
+msgstr ""
+
+msgid "Filter plugins and themes..."
+msgstr ""
+
+msgid "Fix now"
+msgstr ""
+
+msgid "Folder contents are public: %s"
+msgstr ""
+
+msgid "Folder listing is off for uploads, plugins and themes."
+msgstr ""
+
+msgid "Footer text"
+msgstr ""
+
+msgid "Forces browsers to always use HTTPS for your site."
+msgstr ""
+
+msgid "Free disk space"
+msgstr ""
+
+msgid "Generic login errors"
+msgstr ""
+
+msgid "Get a free token"
+msgstr ""
+
+msgid "Get an email or Telegram message when the site goes down."
+msgstr ""
+
+msgid "Give people the lowest role they need and remove old administrator accounts. Last login times appear once users log in again."
+msgstr ""
+
+msgid "Good"
+msgstr ""
+
+msgid "HSTS"
+msgstr ""
+
+msgid "HSTS makes browsers refuse plain HTTP for 6 months. Continue only if your whole site works over HTTPS."
+msgstr ""
+
+msgid "HTTP code"
+msgstr ""
+
+msgid "HTTP code %s"
+msgstr ""
+
+msgid "HTTPS"
+msgstr ""
+
+msgid "Hacks almost always add or modify code files. A baseline lets this plugin notice that."
+msgstr ""
+
+msgid "Hardening"
+msgstr ""
+
+msgid "Header is missing."
+msgstr ""
+
+msgid "Header is present."
+msgstr ""
+
+msgid "Header: HSTS"
+msgstr ""
+
+msgid "Header: Permissions-Policy"
+msgstr ""
+
+msgid "Header: Referrer-Policy"
+msgstr ""
+
+msgid "Header: X-Content-Type-Options"
+msgstr ""
+
+msgid "Header: clickjacking protection"
+msgstr ""
+
+msgid "Headers & delivery"
+msgstr ""
+
+msgid "Healthy"
+msgstr ""
+
+msgid "Hide WordPress version"
+msgstr ""
+
+msgid "Hides usernames from visitors: blocks /?author=N, removes the REST API users list and the user sitemap. Logged-in users are not affected."
+msgstr ""
+
+msgid "Home page request"
+msgstr ""
+
+msgid "Home page response time"
+msgstr ""
+
+msgid "How to fix"
+msgstr ""
+
+msgid "IP unblocked."
+msgstr ""
+
+msgid "If an attacker gets an admin login, the editor lets them inject code in seconds."
+msgstr ""
+
+msgid "If the domain expires, your website and all your email stop working and someone else can buy it."
+msgstr ""
+
+msgid "Import"
+msgstr ""
+
+msgid "In wp-config.php set WP_DEBUG_DISPLAY to false (and WP_DEBUG to false on a live site)."
+msgstr ""
+
+msgid "Inactive"
+msgstr ""
+
+msgid "Inactive plugins"
+msgstr ""
+
+msgid "Incorrect username or password."
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Inspect and delete these files, change all passwords, and turn on \"Block PHP execution in uploads\" in the Hardening tab."
+msgstr ""
+
+msgid "Install a backup plugin (for example UpdraftPlus), schedule daily backups and store copies off the server."
+msgstr ""
+
+msgid "Install a two-factor plugin (for example \"Two-Factor\" or \"WP 2FA\") and require it for administrators."
+msgstr ""
+
+msgid "Install an SSL certificate (many hosts include a free one), then set both addresses to https:// in Settings → General."
+msgstr ""
+
+msgid "Installed plugins"
+msgstr ""
+
+msgid "Installs plugin updates automatically. Keep daily backups, because an update can occasionally break a site."
+msgstr ""
+
+msgid "Installs theme updates automatically. Child themes protect your customisations."
+msgstr ""
+
+msgid "Inventory"
+msgstr ""
+
+msgid "Issues by area"
+msgstr ""
+
+msgid "Issues overview"
+msgstr ""
+
+msgid "It takes about two minutes. Every protection can be turned off again."
+msgstr ""
+
+msgid "Jetpack, the WordPress mobile app and some remote tools need XML-RPC. Disable it anyway?"
+msgstr ""
+
+msgid "Knowing real usernames halves the work of a password-guessing attack."
+msgstr ""
+
+msgid "Known vulnerabilities"
+msgstr ""
+
+msgid "Largest database tables"
+msgstr ""
+
+msgid "Last UpdraftPlus backup was %s."
+msgstr ""
+
+msgid "Last check"
+msgstr ""
+
+msgid "Last scan"
+msgstr ""
+
+msgid "Light / Dark"
+msgstr ""
+
+msgid "Limit failed logins"
+msgstr ""
+
+msgid "Limits which browser features (camera, microphone) embedded content may use."
+msgstr ""
+
+msgid "Lists recently changed PHP files and flags well-known malware patterns. This is a heuristic: a flagged file needs a human review, and a clean result is not a guarantee."
+msgstr ""
+
+msgid "Load log"
+msgstr ""
+
+msgid "Locale"
+msgstr ""
+
+msgid "Lockout length (minutes)"
+msgstr ""
+
+msgid "Log file emptied."
+msgstr ""
+
+msgid "Login attempt limits"
+msgstr ""
+
+msgid "Login lockout"
+msgstr ""
+
+msgid "Login lockout: IP %s (username tried: %s)"
+msgstr ""
+
+msgid "Logo URL (https)"
+msgstr ""
+
+msgid "Logs can reveal file paths, plugin errors and sometimes personal data."
+msgstr ""
+
+msgid "Look back"
+msgstr ""
+
+msgid "Low memory causes white screens and failed updates with larger plugins."
+msgstr ""
+
+msgid "Low-risk switches that block common attacks."
+msgstr ""
+
+msgid "Maintenance mode"
+msgstr ""
+
+msgid "Maintenance mode is on"
+msgstr ""
+
+msgid "Maintenance mode turned off"
+msgstr ""
+
+msgid "Maintenance mode turned on"
+msgstr ""
+
+msgid "Media files"
+msgstr ""
+
+msgid "Memory limit is %s."
+msgstr ""
+
+msgid "Memory limit is only %s."
+msgstr ""
+
+msgid "Memory used by this page"
+msgstr ""
+
+msgid "Message for visitors"
+msgstr ""
+
+msgid "Missing core files"
+msgstr ""
+
+msgid "Missing extensions break updates, image editing, translations or backups."
+msgstr ""
+
+msgid "Missing: %s"
+msgstr ""
+
+msgid "Modified code files"
+msgstr ""
+
+msgid "Modified core files"
+msgstr ""
+
+msgid "Monitor & alerts"
+msgstr ""
+
+msgid "Monitored URL is DOWN"
+msgstr ""
+
+msgid "Monitored URL is back online"
+msgstr ""
+
+msgid "Multisite"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Needs attention"
+msgstr ""
+
+msgid "Never"
+msgstr ""
+
+msgid "New administrator account"
+msgstr ""
+
+msgid "New code files"
+msgstr ""
+
+msgid "New plugin/theme detected:"
+msgstr ""
+
+msgid "New plugins / themes detected"
+msgstr ""
+
+msgid "New security problems found"
+msgstr ""
+
+msgid "Next background check"
+msgstr ""
+
+msgid "Next monitor check"
+msgstr ""
+
+msgid "Nginx rules"
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+msgid "No DMARC record found for %s."
+msgstr ""
+
+msgid "No Gzip/Brotli compression detected."
+msgstr ""
+
+msgid "No IP address is blocked right now."
+msgstr ""
+
+msgid "No PHP files found, but the folder is large so only part of it was scanned."
+msgstr ""
+
+msgid "No PHP files in the uploads folder."
+msgstr ""
+
+msgid "No SPF record found for %s."
+msgstr ""
+
+msgid "No activity recorded yet."
+msgstr ""
+
+msgid "No administrator is named admin."
+msgstr ""
+
+msgid "No alert channel is configured."
+msgstr ""
+
+msgid "No backups, .env, .git or phpinfo files found at common locations."
+msgstr ""
+
+msgid "No baseline yet."
+msgstr ""
+
+msgid "No baseline yet. Create one in the Tools tab to detect tampered or injected code files."
+msgstr ""
+
+msgid "No data yet"
+msgstr ""
+
+msgid "No debug.log file found."
+msgstr ""
+
+msgid "No downtime recorded."
+msgstr ""
+
+msgid "No error log file was found."
+msgstr ""
+
+msgid "No extra URLs are monitored. Add some below."
+msgstr ""
+
+msgid "No generator tag found."
+msgstr ""
+
+msgid "No inactive plugins."
+msgstr ""
+
+msgid "No known backup plugin is active. Your host may still make backups."
+msgstr ""
+
+msgid "No known two-factor login plugin is active."
+msgstr ""
+
+msgid "No known vulnerabilities found in %s plugins and themes."
+msgstr ""
+
+msgid "No open problems."
+msgstr ""
+
+msgid "No open problems. Nice work!"
+msgstr ""
+
+msgid "No page cache or CDN signature detected."
+msgstr ""
+
+msgid "No persistent object cache detected. Helpful for busy or WooCommerce sites."
+msgstr ""
+
+msgid "No scan yet. Press \"Scan now\"."
+msgstr ""
+
+msgid "No security events recorded."
+msgstr ""
+
+msgid "No security scan has been run yet"
+msgstr ""
+
+msgid "No unexpected changes since the baseline."
+msgstr ""
+
+msgid "No unexpected code changes since the baseline (checked %s)."
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "None found in the %1$s items checked so far. %2$s more will be checked on the next scans."
+msgstr ""
+
+msgid "Not enabled. Add a free WPScan API token in the Tools tab to check plugins and themes against a vulnerability database."
+msgstr ""
+
+msgid "Not scanned yet"
+msgstr ""
+
+msgid "Nothing limits repeated failed logins."
+msgstr ""
+
+msgid "Nothing to show for this filter."
+msgstr ""
+
+msgid "OFFLINE"
+msgstr ""
+
+msgid "ONLINE"
+msgstr ""
+
+msgid "OPcache"
+msgstr ""
+
+msgid "OPcache does not look enabled."
+msgstr ""
+
+msgid "OPcache is enabled."
+msgstr ""
+
+msgid "OPcache keeps compiled PHP in memory and makes WordPress noticeably faster."
+msgstr ""
+
+msgid "Off by default. When on, the plugin contacts rdap.org (a public domain registration directory) and sends your domain name to read its expiry date. Nothing else is sent."
+msgstr ""
+
+msgid "Off. Turn on the optional online checks in the Tools tab to see when your domain expires (sends the domain name to rdap.org)."
+msgstr ""
+
+msgid "Old PHP versions no longer get security fixes and are slower."
+msgstr ""
+
+msgid "Old database versions miss security and performance fixes."
+msgstr ""
+
+msgid "Once"
+msgstr ""
+
+msgid "Only choose a proxy option if your site really is behind it, otherwise visitors could fake their IP."
+msgstr ""
+
+msgid "Only plugin and theme names and versions are sent to WPScan."
+msgstr ""
+
+msgid "Open Hardening"
+msgstr ""
+
+msgid "Open Server & Security Info"
+msgstr ""
+
+msgid "Open Tools → File change monitor → Create baseline (do it when you know the site is clean)."
+msgstr ""
+
+msgid "Open Tools → File change monitor, review the listed files, restore clean copies if needed, then accept the current state."
+msgstr ""
+
+msgid "Open alerts"
+msgstr ""
+
+msgid "Open dashboard"
+msgstr ""
+
+msgid "Open report"
+msgstr ""
+
+msgid "Operating system"
+msgstr ""
+
+msgid "Optional online checks"
+msgstr ""
+
+msgid "Optional: turn on \"Permissions-Policy\" in the Hardening tab."
+msgstr ""
+
+msgid "Orphaned post meta"
+msgstr ""
+
+msgid "Outdated plugins are the most common way WordPress sites get hacked."
+msgstr ""
+
+msgid "Outdated themes can contain known vulnerabilities."
+msgstr ""
+
+msgid "Overdue tasks mean backups, updates, scheduled posts and this plugin monitor may not run."
+msgstr ""
+
+msgid "Overview"
+msgstr ""
+
+msgid "PHP %s is old or no longer receives security updates."
+msgstr ""
+
+msgid "PHP %s is supported."
+msgstr ""
+
+msgid "PHP configuration"
+msgstr ""
+
+msgid "PHP display_errors"
+msgstr ""
+
+msgid "PHP does not print errors on screen."
+msgstr ""
+
+msgid "PHP extensions"
+msgstr ""
+
+msgid "PHP files in uploads"
+msgstr ""
+
+msgid "PHP is set to print errors on screen."
+msgstr ""
+
+msgid "PHP max_input_vars"
+msgstr ""
+
+msgid "PHP memory limit"
+msgstr ""
+
+msgid "PHP version"
+msgstr ""
+
+msgid "Page cache / CDN"
+msgstr ""
+
+msgid "Parent"
+msgstr ""
+
+msgid "Parent theme"
+msgstr ""
+
+msgid "Pending updates"
+msgstr ""
+
+msgid "Performance & resources"
+msgstr ""
+
+msgid "Permission checks are not reliable on Windows servers."
+msgstr ""
+
+msgid "Permissions-Policy"
+msgstr ""
+
+msgid "Persistent object cache"
+msgstr ""
+
+msgid "Plugin activated: %s"
+msgstr ""
+
+msgid "Plugin deactivated: %s"
+msgstr ""
+
+msgid "Plugin deleted: %s"
+msgstr ""
+
+msgid "Plugin updates"
+msgstr ""
+
+msgid "Plugins"
+msgstr ""
+
+msgid "Plugins & theme"
+msgstr ""
+
+msgid "Post revisions"
+msgstr ""
+
+msgid "Prepared for"
+msgstr ""
+
+msgid "Prepared for (client name)"
+msgstr ""
+
+msgid "Prevents other sites from embedding yours in a hidden frame to trick your visitors."
+msgstr ""
+
+msgid "Print / PDF"
+msgstr ""
+
+msgid "Problem"
+msgstr ""
+
+msgid "Problems"
+msgstr ""
+
+msgid "Problems to fix"
+msgstr ""
+
+msgid "Protect sensitive files and folders"
+msgstr ""
+
+msgid "Protection turned off."
+msgstr ""
+
+msgid "Protection turned off: %s"
+msgstr ""
+
+msgid "Protection turned on."
+msgstr ""
+
+msgid "Protection turned on: %s"
+msgstr ""
+
+msgid "Protections turned on"
+msgstr ""
+
+msgid "Publicly downloadable: %s"
+msgstr ""
+
+msgid "Published pages"
+msgstr ""
+
+msgid "Published posts"
+msgstr ""
+
+msgid "Raise memory_limit to at least 128M (256M for WooCommerce/page builders) in your hosting PHP settings."
+msgstr ""
+
+msgid "Recent activity"
+msgstr ""
+
+msgid "Recently modified PHP files"
+msgstr ""
+
+msgid "Refresh every 30 s while this tab is open"
+msgstr ""
+
+msgid "Remove leftovers of deleted plugins (the largest options are listed) or ask the plugin author to stop autoloading them."
+msgstr ""
+
+msgid "Removes the generator tag, the version from CSS/JS URLs and the X-Powered-By header."
+msgstr ""
+
+msgid "Removes the theme and plugin code editor from the dashboard. No file is modified; wp-config.php is never touched."
+msgstr ""
+
+msgid "Renew the certificate or check that your host auto-renewal works."
+msgstr ""
+
+msgid "Renew the domain at your registrar and turn on auto-renew."
+msgstr ""
+
+msgid "Repeats"
+msgstr ""
+
+msgid "Replace your current settings with the pasted ones? Passwords and tokens are never imported."
+msgstr ""
+
+msgid "Response time"
+msgstr ""
+
+msgid "Responses are compressed (%s)."
+msgstr ""
+
+msgid "Results are saved. A full scan also runs automatically once a day."
+msgstr ""
+
+msgid "Role of %s changed to %s"
+msgstr ""
+
+msgid "Rows"
+msgstr ""
+
+msgid "Rows removed"
+msgstr ""
+
+msgid "Run a scan to measure it."
+msgstr ""
+
+msgid "Run the first scan to see your security score."
+msgstr ""
+
+msgid "Run your first scan"
+msgstr ""
+
+msgid "Runs"
+msgstr ""
+
+msgid "SPF record"
+msgstr ""
+
+msgid "SSL & email DNS"
+msgstr ""
+
+msgid "SSL certificate"
+msgstr ""
+
+msgid "Safe cleanup"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Save alert channels"
+msgstr ""
+
+msgid "Save monitor settings"
+msgstr ""
+
+msgid "Save the current state of all code files as the clean baseline? Do this only when you trust that the site is clean."
+msgstr ""
+
+msgid "Saved."
+msgstr ""
+
+msgid "Scan error"
+msgstr ""
+
+msgid "Scan files"
+msgstr ""
+
+msgid "Scan finished."
+msgstr ""
+
+msgid "Scan now"
+msgstr ""
+
+msgid "Scanning"
+msgstr ""
+
+msgid "Scheduled tasks"
+msgstr ""
+
+msgid "Scheduled tasks (WP-Cron)"
+msgstr ""
+
+msgid "Scheduled tasks are running on time."
+msgstr ""
+
+msgid "Score"
+msgstr ""
+
+msgid "Score trend"
+msgstr ""
+
+msgid "Search checks..."
+msgstr ""
+
+msgid "Security"
+msgstr ""
+
+msgid "Security & health report"
+msgstr ""
+
+msgid "Security events"
+msgstr ""
+
+msgid "Security score"
+msgstr ""
+
+msgid "Security score: %s / 100"
+msgstr ""
+
+msgid "Security, performance and uptime in one place."
+msgstr ""
+
+msgid "See your score and what needs attention."
+msgstr ""
+
+msgid "Select at least one item."
+msgstr ""
+
+msgid "Send reports to (comma separated)"
+msgstr ""
+
+msgid "Send test alert"
+msgstr ""
+
+msgid "Send test email"
+msgstr ""
+
+msgid "Sends a real test email through WordPress so you can see if orders, forms and password resets can reach inboxes."
+msgstr ""
+
+msgid "Sensitive files"
+msgstr ""
+
+msgid "Server"
+msgstr ""
+
+msgid "Server disk free"
+msgstr ""
+
+msgid "Server disk total (shared by all sites on it)"
+msgstr ""
+
+msgid "Server technology disclosure"
+msgstr ""
+
+msgid "Set display_errors = Off in php.ini or in your hosting PHP settings."
+msgstr ""
+
+msgid "Set files to 644 (or 640) and folders to 755 in your file manager. wp-config.php can be 600/640 on most hosts."
+msgstr ""
+
+msgid "Set max_input_vars to 3000 or more in your hosting PHP settings."
+msgstr ""
+
+msgid "Set up alerts"
+msgstr ""
+
+msgid "Settings backup"
+msgstr ""
+
+msgid "Settings imported from a backup file"
+msgstr ""
+
+msgid "Settings imported."
+msgstr ""
+
+msgid "Show the exact rules"
+msgstr ""
+
+msgid "Show the score in the admin bar"
+msgstr ""
+
+msgid "Shows the end of your PHP / WordPress error log. Read it, fix what it mentions, then empty it."
+msgstr ""
+
+msgid "Shows the same message for a wrong username and a wrong password, so attackers cannot tell which usernames exist."
+msgstr ""
+
+msgid "Site address"
+msgstr ""
+
+msgid "Site health at a glance"
+msgstr ""
+
+msgid "Site is DOWN"
+msgstr ""
+
+msgid "Site is back online"
+msgstr ""
+
+msgid "Site status"
+msgstr ""
+
+msgid "Size"
+msgstr ""
+
+msgid "Skipped: the server answers 200 for missing URLs, so results would be unreliable."
+msgstr ""
+
+msgid "Slow pages lose visitors and rank lower in search."
+msgstr ""
+
+msgid "Something went wrong."
+msgstr ""
+
+msgid "Spam comments"
+msgstr ""
+
+msgid "Status"
+msgstr ""
+
+msgid "Stop ignoring"
+msgstr ""
+
+msgid "Stops browsers from guessing file types, which blocks some upload-based attacks."
+msgstr ""
+
+msgid "Storage"
+msgstr ""
+
+msgid "Summary"
+msgstr ""
+
+msgid "Suspicious file scan"
+msgstr ""
+
+msgid "System information for support"
+msgstr ""
+
+msgid "Table"
+msgstr ""
+
+msgid "Take a backup, then update from Dashboard → Updates."
+msgstr ""
+
+msgid "Takes a snapshot of all code files (WordPress core, plugins, themes). Later changes to code that was not updated through a normal plugin, theme or WordPress update are reported, which is how injected malware looks."
+msgstr ""
+
+msgid "Task"
+msgstr ""
+
+msgid "Telegram bot token"
+msgstr ""
+
+msgid "Telegram chat ID"
+msgstr ""
+
+msgid "Tells browsers to use HTTPS only (6 months). Turn on only when every part of your site works over HTTPS."
+msgstr ""
+
+msgid "Temporarily blocks an IP address after repeated wrong passwords. Settings are below."
+msgstr ""
+
+msgid "Test alert"
+msgstr ""
+
+msgid "Test email"
+msgstr ""
+
+msgid "Test email sent. Check your inbox (and spam)."
+msgstr ""
+
+msgid "The .htaccess file is not writable. Change its permissions or add the rules manually."
+msgstr ""
+
+msgid "The REST API does not list users to visitors."
+msgstr ""
+
+msgid "The REST API lists %s user(s): %s"
+msgstr ""
+
+msgid "The Telegram token is stored in your database. Use a bot made only for alerts."
+msgstr ""
+
+msgid "The WPScan daily request limit was reached. The rest is checked automatically later."
+msgstr ""
+
+msgid "The WPScan token was rejected. Check it in the Tools tab."
+msgstr ""
+
+msgid "The account \"%1$s\" now has the administrator role (changed by: %2$s, IP %3$s). If this was not you, act immediately."
+msgstr ""
+
+msgid "The built-in file editor is disabled."
+msgstr ""
+
+msgid "The built-in file editor is enabled."
+msgstr ""
+
+msgid "The certificate expired %s day(s) ago."
+msgstr ""
+
+msgid "The certificate expires in %s day(s)."
+msgstr ""
+
+msgid "The default prefix wp_ is used."
+msgstr ""
+
+msgid "The domain registration expired %s day(s) ago."
+msgstr ""
+
+msgid "The domain registration expires in %s day(s)."
+msgstr ""
+
+msgid "The email could not be sent"
+msgstr ""
+
+msgid "The generator meta tag reveals your WordPress version."
+msgstr ""
+
+msgid "The home page answered in %s ms (measured from the server itself)."
+msgstr ""
+
+msgid "The log file could not be emptied."
+msgstr ""
+
+msgid "The report email could not be sent."
+msgstr ""
+
+msgid "The report was emailed."
+msgstr ""
+
+msgid "The server rejected these rules, so the change was rolled back automatically. Your site is unchanged."
+msgstr ""
+
+msgid "The site counts as up when it answers with a code below 500. Two failed checks in a row trigger an alert."
+msgstr ""
+
+msgid "The site does not use HTTPS, so there is no certificate to check."
+msgstr ""
+
+msgid "The text \"%s\" was not found on the page."
+msgstr ""
+
+msgid "The trend appears after a few scans."
+msgstr ""
+
+msgid "The uploads folder should only contain media. PHP files there are a classic sign of a hacked site (backdoor)."
+msgstr ""
+
+msgid "The user sitemap is not public."
+msgstr ""
+
+msgid "The weekly email (Monitor tab) uses this report."
+msgstr ""
+
+msgid "Theme & plugin file editor"
+msgstr ""
+
+msgid "Theme switched to: %s"
+msgstr ""
+
+msgid "Theme updates"
+msgstr ""
+
+msgid "Themes"
+msgstr ""
+
+msgid "These files can contain passwords, database dumps or your full source code."
+msgstr ""
+
+msgid "This edits your .htaccess file (backup taken, automatic rollback if the site stops answering). Continue?"
+msgstr ""
+
+msgid "This feature needs Apache or LiteSpeed. Use the Nginx snippet shown below instead."
+msgstr ""
+
+msgid "This group could not be scanned: %s"
+msgstr ""
+
+msgid "This is a test alert from Server & Security Info."
+msgstr ""
+
+msgid "This is a test email from Server & Security Info. If you can read it, your site can send email."
+msgstr ""
+
+msgid "This is not a valid settings file."
+msgstr ""
+
+msgid "This plugin limits failed logins."
+msgstr ""
+
+msgid "This plugin never edits wp-config.php. Copy these lines yourself if you want them."
+msgstr ""
+
+msgid "Time zone"
+msgstr ""
+
+msgid "Too many failed logins. Try again in %d minute(s)."
+msgstr ""
+
+msgid "Tools"
+msgstr ""
+
+msgid "Trashed comments"
+msgstr ""
+
+msgid "Turn WP_DEBUG off when you finish troubleshooting."
+msgstr ""
+
+msgid "Turn on"
+msgstr ""
+
+msgid "Turn on \"Basic security headers\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on \"Block username enumeration\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on \"Disable XML-RPC\" in the Hardening tab. Keep it on only if you use Jetpack, the WordPress mobile app or remote publishing."
+msgstr ""
+
+msgid "Turn on \"Disable file editor\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on \"HSTS\" in the Hardening tab once HTTPS works everywhere on your site."
+msgstr ""
+
+msgid "Turn on \"Hide WordPress version\" in the Hardening tab, or set expose_php = Off."
+msgstr ""
+
+msgid "Turn on \"Hide WordPress version\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on \"Limit failed logins\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on \"Protect sensitive files and folders\" in the Hardening tab (Apache/LiteSpeed), or add autoindex off in Nginx."
+msgstr ""
+
+msgid "Turn on \"Protect sensitive files and folders\" in the Hardening tab."
+msgstr ""
+
+msgid "Turn on all recommended low-risk protections now? You can turn each one off again in the Hardening tab."
+msgstr ""
+
+msgid "Turn on all recommended protections"
+msgstr ""
+
+msgid "Turn on recommended protections"
+msgstr ""
+
+msgid "Turn this protection on now? You can turn it off again in the Hardening tab."
+msgstr ""
+
+msgid "Turns off xmlrpc.php. Leave it off only if you do not use Jetpack, the WordPress mobile app or remote publishing."
+msgstr ""
+
+msgid "Two-factor authentication"
+msgstr ""
+
+msgid "Two-factor login stops attackers even when they know the password."
+msgstr ""
+
+msgid "Unblock"
+msgstr ""
+
+msgid "Unblock all"
+msgstr ""
+
+msgid "Unchecked"
+msgstr ""
+
+msgid "Unknown files in wp-admin / wp-includes / root"
+msgstr ""
+
+msgid "Unknown option."
+msgstr ""
+
+msgid "Update"
+msgstr ""
+
+msgid "Update information is not available yet. Open Dashboard → Updates once."
+msgstr ""
+
+msgid "Update the listed plugin or theme to the fixed version, or replace it if no fix exists."
+msgstr ""
+
+msgid "Updated or installed components (accepted automatically)"
+msgstr ""
+
+msgid "Updates fix security holes that attackers actively exploit."
+msgstr ""
+
+msgid "Uploads folder (this site)"
+msgstr ""
+
+msgid "Uptime (24h)"
+msgstr ""
+
+msgid "Uptime (last 24h): %s"
+msgstr ""
+
+msgid "Use a custom prefix on new installs. Changing it on a live site needs a full backup and care."
+msgstr ""
+
+msgid "Use a page cache plugin, enable OPcache, remove heavy plugins and check your hosting plan."
+msgstr ""
+
+msgid "User account created: %s"
+msgstr ""
+
+msgid "User account deleted: %s"
+msgstr ""
+
+msgid "Username \"admin\""
+msgstr ""
+
+msgid "Username leak: /?author=N"
+msgstr ""
+
+msgid "Username leak: REST API users"
+msgstr ""
+
+msgid "Username leak: user sitemap"
+msgstr ""
+
+msgid "Usernames can be discovered: %s"
+msgstr ""
+
+msgid "Users"
+msgstr ""
+
+msgid "Verify core files"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "View all activity"
+msgstr ""
+
+msgid "Visible errors can reveal file paths and database details to visitors."
+msgstr ""
+
+msgid "Visit the site regularly or add a real server cron job that calls wp-cron.php every 5 minutes."
+msgstr ""
+
+msgid "Visitor IP source"
+msgstr ""
+
+msgid "Visitors see a maintenance page (HTTP 503, search engines wait). Administrators and the IP addresses below still see the real site."
+msgstr ""
+
+msgid "Vulnerability database (WPScan)"
+msgstr ""
+
+msgid "WP-Cron"
+msgstr ""
+
+msgid "WP-Cron is disabled on this site. The background monitor only works if a real server cron calls wp-cron.php."
+msgstr ""
+
+msgid "WP-Cron looks overdue. Background checks run only when your site gets visits or a real server cron calls wp-cron.php."
+msgstr ""
+
+msgid "WPScan API token"
+msgstr ""
+
+msgid "WP_DEBUG is off."
+msgstr ""
+
+msgid "WP_DEBUG is on and errors are shown on screen."
+msgstr ""
+
+msgid "WP_DEBUG is on, but errors are hidden from visitors."
+msgstr ""
+
+msgid "WP_MAX_MEMORY_LIMIT"
+msgstr ""
+
+msgid "WP_MEMORY_LIMIT"
+msgstr ""
+
+msgid "Warning"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "Warnings to review"
+msgstr ""
+
+msgid "Watch up to 5 more addresses (checkout, login, API). One per line. Add \" | text\" to also require that text on the page, for example: https://example.com/shop | Add to cart"
+msgstr ""
+
+msgid "We are doing some scheduled maintenance. Please check back soon."
+msgstr ""
+
+msgid "Web server"
+msgstr ""
+
+msgid "Webhook URL (Discord / Slack / custom, https only)"
+msgstr ""
+
+msgid "Welcome! Get protected in 3 steps"
+msgstr ""
+
+msgid "What to fix first"
+msgstr ""
+
+msgid "When"
+msgstr ""
+
+msgid "White label: hide the developer credits in the dashboard and in reports"
+msgstr ""
+
+msgid "Why it matters"
+msgstr ""
+
+msgid "Without HTTPS, logins and form data travel in plain text and browsers show a warning."
+msgstr ""
+
+msgid "Without SPF, emails from your site (orders, contact forms, password resets) are more likely to land in spam."
+msgstr ""
+
+msgid "Without limits, bots can try thousands of passwords per hour."
+msgstr ""
+
+msgid "WordPress %s is available (you run %s)."
+msgstr ""
+
+msgid "WordPress %s is up to date."
+msgstr ""
+
+msgid "WordPress & updates"
+msgstr ""
+
+msgid "WordPress core"
+msgstr ""
+
+msgid "WordPress core files match the official checksums."
+msgstr ""
+
+msgid "WordPress tables"
+msgstr ""
+
+msgid "WordPress version"
+msgstr ""
+
+msgid "WordPress version in page source"
+msgstr ""
+
+msgid "Working..."
+msgstr ""
+
+msgid "World-writable files let any account on a shared server (or any exploited site) modify your site."
+msgstr ""
+
+msgid "Writable by everyone on the server: %s"
+msgstr ""
+
+msgid "X-Powered-By is not sent."
+msgstr ""
+
+msgid "X-Powered-By reveals: %s"
+msgstr ""
+
+msgid "XML-RPC"
+msgstr ""
+
+msgid "XML-RPC allows many password guesses in one request. Most sites do not need it."
+msgstr ""
+
+msgid "XML-RPC is disabled or blocked."
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "Your brand / company name"
+msgstr ""
+
+msgid "Your server runs Nginx, which ignores .htaccess. Add these rules to your server block."
+msgstr ""
+
+msgid "Your site address does not use HTTPS."
+msgstr ""
+
+msgid "Your site address uses HTTPS."
+msgstr ""
+
+msgid "Your site did not respond correctly (HTTP code %s) on two checks in a row."
+msgstr ""
+
+msgid "Your site responded again after about %s of downtime."
+msgstr ""
+
+msgid "about %s day(s) until the server disk is full at the current rate"
+msgstr ""
+
+msgid "all clear"
+msgstr ""
+
+msgid "checks"
+msgstr ""
+
+msgid "day(s) ago"
+msgstr ""
+
+msgid "days"
+msgstr ""
+
+msgid "debug.log exists but is not public."
+msgstr ""
+
+msgid "debug.log file"
+msgstr ""
+
+msgid "display_errors"
+msgstr ""
+
+msgid "files"
+msgstr ""
+
+msgid "fixed in %s"
+msgstr ""
+
+msgid "free"
+msgstr ""
+
+msgid "hr ago"
+msgstr ""
+
+msgid "in %s"
+msgstr ""
+
+msgid "just now"
+msgstr ""
+
+msgid "last lines"
+msgstr ""
+
+msgid "max_execution_time"
+msgstr ""
+
+msgid "max_input_vars"
+msgstr ""
+
+msgid "max_input_vars is %s."
+msgstr ""
+
+msgid "memory_limit"
+msgstr ""
+
+msgid "min"
+msgstr ""
+
+msgid "min ago"
+msgstr ""
+
+msgid "ms"
+msgstr ""
+
+msgid "no fix yet"
+msgstr ""
+
+msgid "open issues"
+msgstr ""
+
+msgid "partial"
+msgstr ""
+
+msgid "partial scan"
+msgstr ""
+
+msgid "post_max_size"
+msgstr ""
+
+msgid "readme.html"
+msgstr ""
+
+msgid "readme.html is not public."
+msgstr ""
+
+msgid "readme.html is public and reveals your WordPress version."
+msgstr ""
+
+msgid "tables"
+msgstr ""
+
+msgid "text not found"
+msgstr ""
+
+msgid "to review"
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "upload_max_filesize"
+msgstr ""
+
+msgid "wp-config.php snippet"
+msgstr ""
+
+msgid "wp-config.php, .htaccess and key folders are not world-writable (wp-config.php is %s)."
+msgstr ""
+
+msgid "wp-content/debug.log is publicly downloadable."
+msgstr ""
+
+msgid "wp-sitemap-users-1.xml is public and lists author pages."
+msgstr ""
+
+msgid "xmlrpc.php is active. It is a common target for brute-force attacks."
+msgstr ""
